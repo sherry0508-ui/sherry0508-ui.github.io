@@ -1,10 +1,73 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-Hant">
 <head>
-    <title>黃巧媛</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: white;
+      font-family: "Microsoft JhengHei", sans-serif;
+    }
+
+    h1 {
+      font-size: 60px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 24px;
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 999px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+
+    .photos {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+
+    .photos img {
+      width: 220px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+  </style>
 </head>
 <body>
-    <h2>絕交</h2>
-    <button onclick="alert('安安')">點我</button>
+  <div class="photos">
+    <img src="photo1.jpg" alt="photo 1">
+    <img src="photo2.jpg" alt="photo 2">
+    <img src="photo3.jpg" alt="photo 3">
+  </div>
+  <h1>Happy Birthday</h1>
+  <p>祝你生日快樂</p>
+  <button type="button" onclick="showMessage()">按我</button>
+  <script>
+    function showMessage() {
+      alert("生日快樂！希望你每天都開開心心 ❤️我最喜歡你了");
+    }
+  </script>
+  <audio id="background-music" src="music.mp3" autoplay loop></audio>
 </body>
 </html>
